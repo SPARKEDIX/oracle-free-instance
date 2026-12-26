@@ -1,0 +1,10 @@
+.env
+keys.txt
+*.pem
+oracle_ssh_key*
+oracle_instance.json
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
