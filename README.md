@@ -41,7 +41,7 @@ Jo single-line base64 output aaye, wo `OCI_PRIVATE_KEY_B64=` ke aage paste kar d
 - `OCI_SSH_PUBLIC_KEY` - khali chhoda to script khud SSH keypair bana ke `oracle_ssh_key.pem` + `.pub` save karegi. **Botkeep.cloud par ye file restart/redeploy par ud sakti hai**, isliye wahan apni public key paste karna better hai (private key apne paas safe rakho).
 - `OCI_AVAILABILITY_DOMAIN` - khali chhodo to script saare availability domains par rotate karti hai (capacity milne ke chances zyada). Agar specific AD chahiye to wahi naam daalo.
 - `OCI_IMAGE_OCID` - khali chhodo to latest compatible Ubuntu (ya fallback Oracle Linux) automatically choose hoti hai.
-- `OCI_SHAPE` - default `VM.Standard.A1.Flex` (current Oracle Always Free limit: **2 OCPU / 12 GB RAM**, 1500 OCPU-hours + 9000 GB-hours per month; script default bhi 2/12 hai). `VM.Standard.E2.1.Micro` bhi try kar sakte ho (up to 2 instances, 1/8 OCPU / 1 GB each; non-Flex shape par OCPUS/MEMORY ignore hote hain).
+- `OCI_SHAPE` - default `VM.Standard.A1.Flex`. Script default **1 OCPU / 6 GB RAM** hai kyunki Mumbai jaise busy regions me chhota shape jaldi milta hai (Always Free limit: **2 OCPU / 12 GB RAM**, 1500 OCPU-hours + 9000 GB-hours per month; instance milne ke baad Oracle Console se shape 2 OCPU / 12 GB tak badha sakte ho). `OCI_OCPUS` / `OCI_MEMORY_GB` se override kar sakte ho. `VM.Standard.E2.1.Micro` bhi try kar sakte ho (up to 2 instances, 1/8 OCPU / 1 GB each; non-Flex shape par OCPUS/MEMORY ignore hote hain).
 - Notifications: `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`, ya `DISCORD_WEBHOOK_URL`.
 
 ## Local par kaise chalaye

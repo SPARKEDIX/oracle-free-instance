@@ -220,8 +220,8 @@ def load_settings() -> Settings:
     tenancy = cfg["tenancy"]
 
     shape = env_str("OCI_SHAPE", "VM.Standard.A1.Flex")
-    ocpus = env_int("OCI_OCPUS", 2)
-    memory_gb = env_int("OCI_MEMORY_GB", 12)
+    ocpus = env_int("OCI_OCPUS", 1)
+    memory_gb = env_int("OCI_MEMORY_GB", 6)
     if ".Flex" in shape and (ocpus <= 0 or memory_gb <= 0):
         raise ConfigError("Flex shape ke liye OCI_OCPUS aur OCI_MEMORY_GB positive hone chahiye.")
     if shape == "VM.Standard.A1.Flex" and (ocpus > 2 or memory_gb > 12):
